@@ -22,7 +22,7 @@ My work uses Python, R, Bash, Snakemake, simulation, and high-performance comput
 ## Selected projects
 
 - [GhostHunter](https://github.com/Megmugure/GhostHunter)
-- [MSc phylogeography project]([LINK_TO_REPOSITORY](https://github.com/Megmugure/Phylogeography-of-M-oryzae-))
+- [MSc phylogeography project](https://github.com/Megmugure/Phylogeography-of-M-oryzae-)
 
 ## Publications
 
